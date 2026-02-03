@@ -1,0 +1,5 @@
+{
+  "name": "Douane Calculations Morocco",
+  "description": "A professional tool for calculating Moroccan customs values based on Incoterms (FOB, CIF, DAP, CFR) and DUM regimes (023, 312).",
+  "requestFramePermissions": []
+}
